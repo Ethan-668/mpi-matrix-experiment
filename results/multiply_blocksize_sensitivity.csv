@@ -1,0 +1,10 @@
+algorithm,matrix_size,processes,grid_shape,serial_time,parallel_time,speedup,efficiency,correct,notes
+multiply_optimized_blk32,2048,4,NA,7.312713,1.363811,5.36,1.3405,PASSED,blk32
+multiply_optimized_blk32,2048,8,NA,7.286193,0.704653,10.34,1.2925,PASSED,blk32
+multiply_optimized_blk32,2048,16,NA,7.378009,0.443910,16.62,1.0388,PASSED,blk32
+multiply_optimized_blk64,2048,4,NA,7.234873,1.340275,5.40,1.3495,PASSED,blk64
+multiply_optimized_blk64,2048,8,NA,6.936015,0.678326,10.23,1.2781,PASSED,blk64
+multiply_optimized_blk64,2048,16,NA,7.636050,0.454197,16.81,1.0508,PASSED,blk64
+multiply_optimized_blk128,2048,4,NA,7.190606,1.306743,5.50,1.3757,PASSED,blk128
+multiply_optimized_blk128,2048,8,NA,7.127265,0.674932,10.56,1.3200,PASSED,blk128
+multiply_optimized_blk128,2048,16,NA,7.369709,0.411682,17.90,1.1188,PASSED,blk128
