@@ -140,4 +140,3 @@ C = A × B，二维输出分块。使用 `MPI_Dims_create` + `MPI_Cart_create` �
 3. 所有结果以 `Correctness: PASSED` 为准
 4. `block_multiply` 不是 Cannon，也不是严格 SUMMA，是二维输出分块乘法
 5. 16 进程必须使用 `--use-hwthread-cpus`，否则 OpenMPI 报 slot 不足
-6. 不要删除 `results/performance.csv` 和 `figures/`，它们是实验数据和图表
